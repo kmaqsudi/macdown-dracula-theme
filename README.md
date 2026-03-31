@@ -6,15 +6,38 @@
 
 ## Install
 
-All instructions can be found at [draculatheme.com/macdown](https://draculatheme.com/macdown).
+### Editor theme (`Dracula.style`)
+
+1. Go to **MacDown → Preferences → Editor** and press **Reveal**
+2. Copy `Dracula.style` into the `Themes` directory
+3. Press **Reload**, then select **Dracula** from the Theme dropdown
+
+### Preview theme (`dracula.css`)
+
+1. Copy `dracula.css` into `~/Library/Application Support/MacDown/Styles/`
+2. Go to **MacDown → Preferences → Rendering** and select **dracula** from the CSS dropdown
+
+The preview theme includes improved handling for:
+- YAML frontmatter blocks (rendered as a compact info box)
+- Mermaid diagram code blocks (labeled clearly as unrendered source)
+- Callout/admonition blocks (`> [!NOTE]` style)
+- Fenced code blocks with syntax highlighting
+- Full Dracula palette for all markdown elements
+
+### Recommended Rendering Settings
+
+Enable the following in **MacDown → Preferences → Rendering**:
+
+- ✅ Detect Jekyll front-matter
+- ✅ Syntax highlighting in fenced code blocks
+- ✅ GFM task lists
+- ✅ Strikethrough
 
 ## Team
 
 This theme is maintained by the following person(s) and a bunch of [awesome contributors](https://github.com/dracula/macdown/graphs/contributors).
 
-| [![Arandi López](https://avatars3.githubusercontent.com/u/2985233?v=3&s=70)](https://github.com/JimmyMultani) |
-| ------------------------------------------------------------------------------------------------------------- |
-| [Arandi López](https://github.com/arandilopez)                                                                |
+The preview theme for dracula created and added by Khalid Maqsudi [Khalid Maqsudi](https://github.com/kmaqsudi)
 
 ## Community
 
