@@ -2,7 +2,7 @@
 
 > A dark theme for [MacDown](https://macdown.uranusjr.com).
 
-![Screenshot](./screenshot.png)
+![Screenshot](./screenshot.gif)
 
 ## Install
 
